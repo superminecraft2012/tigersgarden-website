@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Anton, Inter, Italiana } from "next/font/google";
 import "./globals.css";
+import { NoticeBar } from "@/components/NoticeBar";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { HappyHourPopup } from "@/components/HappyHourPopup";
@@ -83,6 +84,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
+        <NoticeBar />
         <Header />
         <main id="main" className="flex-1">{children}</main>
         <Footer />
