@@ -205,3 +205,10 @@ body {
     transform: translateY(-50%);
   }
 }
+
+/* notice look, matches the old NoticeBar: its desktop line height was 16px at 12px (1.333);
+   !important because the script writes its own line-height rule with the same weight, later in the page;
+   the script's line_height field is one value for both sizes. */
+@media (min-width: 768px) {
+  #dineably-notices .dn-site-tg .dn-body { line-height: 1.3333 !important; }
+}

@@ -2,10 +2,8 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Anton, Inter, Italiana } from "next/font/google";
 import "./globals.css";
-import { NoticeBar } from "@/components/NoticeBar";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { HappyHourPopup } from "@/components/HappyHourPopup";
 import { site } from "@/lib/site";
 
 const anton = Anton({
@@ -46,6 +44,7 @@ export const metadata: Metadata = {
       { url: "/images/branding/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
+  other: { "dineably-notices": "1.2.0" },
   openGraph: {
     title: `${site.name}, ${site.cuisine}`,
     description: site.tagline,
@@ -84,11 +83,14 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <NoticeBar />
         <Header />
         <main id="main" className="flex-1">{children}</main>
         <Footer />
-        <HappyHourPopup />
+        <Script
+          strategy="afterInteractive"
+          data-site="tigers-garden"
+          src="/dineably/notices-1.2.0.js"
+        />
         <Script
           strategy="afterInteractive"
           data-site="tigers-garden"

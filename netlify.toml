@@ -1,0 +1,4 @@
+[[headers]]
+  for = "/notices.json"
+  [headers.values]
+    Cache-Control = "no-cache"

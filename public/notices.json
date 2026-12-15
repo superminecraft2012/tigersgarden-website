@@ -1,0 +1,42 @@
+{
+  "schema": "dineably-notices/1",
+  "site": "tigers-garden",
+  "tz": "America/Los_Angeles",
+  "component": "1.2.0",
+  "style": {
+    "bg": "#E67E22",
+    "fg": "#0e0d0c",
+    "link": "#0e0d0c",
+    "z": 55,
+    "font": "var(--font-anton)",
+    "font_generic": "sans-serif",
+    "font_size": 11.2,
+    "font_size_desktop": 12,
+    "font_weight": 400,
+    "text_transform": "uppercase",
+    "letter_spacing": 0.15,
+    "line_height": 1.5,
+    "padding": [8, 16],
+    "padding_desktop": [8, 16],
+    "breakpoint": 768,
+    "position": "fixed",
+    "enter": "none",
+    "class": "tg"
+  },
+  "notices": [
+    {
+      "id": "christmas-2026",
+      "kind": "banner",
+      "ref": "holiday:christmas-2026/tigers-garden",
+      "approval": "christmas-2026-34",
+      "start": "2026-12-24",
+      "end": "2026-12-25",
+      "placement": "top",
+      "pages": ["*"],
+      "text": {
+        "2026-12-24": "Open regular hours today, Christmas Eve. Merry Christmas!",
+        "2026-12-25": "Open regular hours today, Christmas Day. Merry Christmas!"
+      }
+    }
+  ]
+}
